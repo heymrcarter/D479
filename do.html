@@ -1,0 +1,103 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Things to Do — Visit Taniti</title>
+<link rel="stylesheet" href="assets/styles.css">
+</head>
+<body data-page="do">
+<div data-slot="header"></div>
+
+<div class="page-band" data-screen-label="Things to Do">
+  <div class="wrap">
+    <p class="crumbs">Home / Things to Do</p>
+    <h1>Things to Do</h1>
+    <p class="lead">Beaches, rainforest, and a living volcano are just the start. Filter by the kind of day you're after — many activities are clustered in Merriton Landing on the north side of Yellow Leaf Bay.</p>
+  </div>
+</div>
+
+<section>
+  <div class="wrap">
+    <div class="filters" data-filter-target="acts">
+      <button class="filter active" data-cat="all">Everything</button>
+      <button class="filter" data-cat="beach">Beach &amp; water</button>
+      <button class="filter" data-cat="rainforest">Rainforest</button>
+      <button class="filter" data-cat="sight">Sightseeing</button>
+      <button class="filter" data-cat="night">Nightlife &amp; town</button>
+    </div>
+
+    <div class="grid grid-3" data-filterable="acts">
+      <div class="card" data-cats="beach">
+        <div class="ph"><img class="ph-photo" src="assets/img/do-snorkel.jpg" alt="snorkeling over coral reef"></div>
+        <div class="card-body"><span class="card-tag">Beach &amp; water</span><h3>Snorkeling at Yellow Leaf Bay</h3>
+          <p class="muted mb-0">Clear, calm water and reefs just off the white-sand beaches that encircle the bay.</p></div>
+      </div>
+      <div class="card" data-cats="beach sight">
+        <div class="ph"><img class="ph-photo" src="assets/img/do-fishing-boat.jpg" alt="chartered fishing boat at sea"></div>
+        <div class="card-body"><span class="card-tag">Beach &amp; water</span><h3>Chartered fishing tours</h3>
+          <p class="muted mb-0">Head out with a local captain for a half- or full-day fishing charter.</p></div>
+      </div>
+      <div class="card" data-cats="beach sight">
+        <div class="ph"><img class="ph-photo" src="assets/img/do-boat-tour.jpg" alt="boat tour around the island"></div>
+        <div class="card-body"><span class="card-tag">Beach &amp; water</span><h3>Boat &amp; bus island tours</h3>
+          <p class="muted mb-0">See Taniti by water or by road on a guided tour of the coastline and interior.</p></div>
+      </div>
+
+      <div class="card" data-cats="rainforest">
+        <div class="ph warm"><img class="ph-photo" src="assets/img/do-zipline.jpg" alt="zip-line through canopy"></div>
+        <div class="card-body"><span class="card-tag">Rainforest</span><h3>Rainforest zip-lining</h3>
+          <p class="muted mb-0">Fly through the canopy on a guided zip-line course in the tropical interior.</p></div>
+      </div>
+      <div class="card" data-cats="rainforest sight">
+        <div class="ph warm"><img class="ph-photo" src="assets/img/do-hike.jpg" alt="guided rainforest hike"></div>
+        <div class="card-body"><span class="card-tag">Rainforest</span><h3>Rainforest hikes</h3>
+          <p class="muted mb-0">Walk lush, well-marked trails through Taniti's protected rainforest.</p></div>
+      </div>
+      <div class="card" data-cats="rainforest sight">
+        <div class="ph warm"><img class="ph-photo" src="assets/img/do-volcano.jpg" alt="volcano crater overlook"></div>
+        <div class="card-body"><span class="card-tag">Rainforest · Iconic</span><h3>Visit the active volcano</h3>
+          <p class="muted mb-0">Take a guided tour to Taniti's small active volcano in the mountainous interior.</p></div>
+      </div>
+
+      <div class="card" data-cats="sight">
+        <div class="ph sand"><img class="ph-photo" src="assets/img/do-museum.jpg" alt="local history museum gallery"></div>
+        <div class="card-body"><span class="card-tag">Sightseeing</span><h3>Taniti History Museum</h3>
+          <p class="muted mb-0">Learn the island's story, from indigenous heritage to its fishing and farming roots.</p></div>
+      </div>
+      <div class="card" data-cats="sight">
+        <div class="ph sand"><img class="ph-photo" src="assets/img/do-helicopter.jpg" alt="helicopter over the coast"></div>
+        <div class="card-body"><span class="card-tag">Sightseeing</span><h3>Helicopter rides</h3>
+          <p class="muted mb-0">See the bay, beaches, and volcano from the air on a scenic flight.</p></div>
+      </div>
+      <div class="card" data-cats="sight">
+        <div class="ph sand"><img class="ph-photo" src="assets/img/do-artgallery.jpg" alt="art gallery interior"></div>
+        <div class="card-body"><span class="card-tag">Sightseeing</span><h3>Art galleries</h3>
+          <p class="muted mb-0">Browse local art in the galleries of Taniti City and Merriton Landing.</p></div>
+      </div>
+
+      <div class="card" data-cats="night">
+        <div class="ph"><img class="ph-photo" src="assets/img/do-brewery.jpg" alt="microbrewery taproom"></div>
+        <div class="card-body"><span class="card-tag">Nightlife &amp; town</span><h3>Pubs &amp; the microbrewery</h3>
+          <p class="muted mb-0">Several pubs and a local microbrewery, mostly around Merriton Landing.</p></div>
+      </div>
+      <div class="card" data-cats="night">
+        <div class="ph"><img class="ph-photo" src="assets/img/do-club.jpg" alt="dance club at night"></div>
+        <div class="card-body"><span class="card-tag">Nightlife &amp; town</span><h3>The dance club</h3>
+          <p class="muted mb-0">Taniti's new dance club keeps Merriton Landing buzzing after dark.</p></div>
+      </div>
+      <div class="card" data-cats="night">
+        <div class="ph"><img class="ph-photo" src="assets/img/do-arcade.jpg" alt="arcade &amp; bowling lanes"></div>
+        <div class="card-body"><span class="card-tag">Nightlife &amp; town</span><h3>Arcade, bowling &amp; cinema</h3>
+          <p class="muted mb-0">Rainy-day favorites: an arcade, bowling alley, and movie theater in town.</p></div>
+      </div>
+    </div>
+
+    <p class="muted" style="margin-top:30px;font-size:.92rem;">Coming next year: a nine-hole golf course, currently under construction.</p>
+  </div>
+</section>
+
+<div data-slot="footer"></div>
+<script src="assets/site.js"></script>
+</body>
+</html>

@@ -1,0 +1,117 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Where to Eat — Visit Taniti</title>
+<link rel="stylesheet" href="assets/styles.css">
+</head>
+<body data-page="eat">
+<div data-slot="header"></div>
+
+<div class="page-band" data-screen-label="Eat">
+  <div class="wrap">
+    <p class="crumbs">Home / Eat</p>
+    <h1>Where to Eat</h1>
+    <p class="lead">Ten restaurants across the island — fresh local fish and rice, American favorites, and Pan-Asian cuisine. Filter by what you're craving.</p>
+  </div>
+</div>
+
+<!-- TASTE OF TANITI -->
+<section class="section-alt section-tight">
+  <div class="wrap">
+    <div class="feature">
+      <div class="feature-media"><div class="ph sand"><img class="ph-photo" src="assets/img/eat-feature-fish.jpg" alt="line-caught reef fish grilled with island rice &amp; lime"></div></div>
+      <div>
+        <p class="eyebrow">Taste of Taniti</p>
+        <h2>Start with the local catch.</h2>
+        <p class="lead">The island&rsquo;s signature meal is simple and unforgettable: line-caught reef fish, grilled the same day it&rsquo;s landed and served over fragrant island rice.</p>
+        <p class="muted">Not sure about local seafood? Most dishes are mild, fresh, and simply prepared — the kind of fish even cautious eaters come home talking about. Prefer something familiar? You&rsquo;ll also find classic American plates and a growing Pan-Asian scene around Merriton Landing. Use the filters below to find your table.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section>
+  <div class="wrap">
+    <div class="filters" data-filter-target="eats">
+      <button class="filter active" data-cat="all">All cuisines</button>
+      <button class="filter" data-cat="local">Local fish &amp; rice</button>
+      <button class="filter" data-cat="american">American</button>
+      <button class="filter" data-cat="panasian">Pan-Asian</button>
+    </div>
+
+    <div class="row-list" data-filterable="eats">
+      <!-- LOCAL x5 -->
+      <div class="list-row" data-cats="local">
+        <div class="ph sand"><img class="ph-photo" src="assets/img/eat-fish1.jpg" alt="grilled catch &amp; rice"></div>
+        <div><span class="pill">Local fish &amp; rice</span><h3 style="margin:8px 0 4px;">The Fisherman's Table</h3>
+          <p class="muted mb-0">The morning's catch over island rice, served harborside in Taniti City.</p></div>
+        <div class="muted">Taniti City</div>
+      </div>
+      <div class="list-row" data-cats="local">
+        <div class="ph sand"><img class="ph-photo" src="assets/img/eat-fish2.jpg" alt="seaside fish plate"></div>
+        <div><span class="pill">Local fish &amp; rice</span><h3 style="margin:8px 0 4px;">Yellow Leaf Kitchen</h3>
+          <p class="muted mb-0">Family-run spot on the bay specializing in line-caught reef fish.</p></div>
+        <div class="muted">Yellow Leaf Bay</div>
+      </div>
+      <div class="list-row" data-cats="local">
+        <div class="ph sand"><img class="ph-photo" src="assets/img/eat-fish3.jpg" alt="clay-pot rice dish"></div>
+        <div><span class="pill">Local fish &amp; rice</span><h3 style="margin:8px 0 4px;">Harbor &amp; Rice</h3>
+          <p class="muted mb-0">Traditional Tanitian recipes passed down three generations.</p></div>
+        <div class="muted">Taniti City</div>
+      </div>
+      <div class="list-row" data-cats="local">
+        <div class="ph sand"><img class="ph-photo" src="assets/img/eat-fish4.jpg" alt="grilled fish skewers"></div>
+        <div><span class="pill">Local fish &amp; rice</span><h3 style="margin:8px 0 4px;">Volcano View Grill</h3>
+          <p class="muted mb-0">Open-air grill with island fish and a view toward the interior.</p></div>
+        <div class="muted">Merriton Landing</div>
+      </div>
+      <div class="list-row" data-cats="local">
+        <div class="ph sand"><img class="ph-photo" src="assets/img/eat-fish5.jpg" alt="banana-leaf fish"></div>
+        <div><span class="pill">Local fish &amp; rice</span><h3 style="margin:8px 0 4px;">Reef &amp; Reef</h3>
+          <p class="muted mb-0">Casual local favorite for fresh fish and coconut rice.</p></div>
+        <div class="muted">Taniti City</div>
+      </div>
+      <!-- AMERICAN x3 -->
+      <div class="list-row" data-cats="american">
+        <div class="ph"><img class="ph-photo" src="assets/img/eat-burger.jpg" alt="burger &amp; fries"></div>
+        <div><span class="pill">American</span><h3 style="margin:8px 0 4px;">Landing Burger Co.</h3>
+          <p class="muted mb-0">Classic burgers, fries, and milkshakes in the heart of Merriton Landing.</p></div>
+        <div class="muted">Merriton Landing</div>
+      </div>
+      <div class="list-row" data-cats="american">
+        <div class="ph"><img class="ph-photo" src="assets/img/eat-breakfast.jpg" alt="diner breakfast plate"></div>
+        <div><span class="pill">American</span><h3 style="margin:8px 0 4px;">Sandbar Diner</h3>
+          <p class="muted mb-0">All-day American breakfast and comfort food near the beach.</p></div>
+        <div class="muted">Yellow Leaf Bay</div>
+      </div>
+      <div class="list-row" data-cats="american">
+        <div class="ph"><img class="ph-photo" src="assets/img/eat-steak.jpg" alt="steak &amp; salad"></div>
+        <div><span class="pill">American</span><h3 style="margin:8px 0 4px;">The Anchor Grill</h3>
+          <p class="muted mb-0">Steaks, salads, and an American wine list, downtown.</p></div>
+        <div class="muted">Taniti City</div>
+      </div>
+      <!-- PAN-ASIAN x2 -->
+      <div class="list-row" data-cats="panasian">
+        <div class="ph warm"><img class="ph-photo" src="assets/img/eat-ramen.jpg" alt="ramen &amp; dumplings"></div>
+        <div><span class="pill">Pan-Asian</span><h3 style="margin:8px 0 4px;">Lotus &amp; Lime</h3>
+          <p class="muted mb-0">Pan-Asian menu spanning ramen, curries, and dumplings.</p></div>
+        <div class="muted">Merriton Landing</div>
+      </div>
+      <div class="list-row" data-cats="panasian">
+        <div class="ph warm"><img class="ph-photo" src="assets/img/eat-sushi.jpg" alt="sushi platter"></div>
+        <div><span class="pill">Pan-Asian</span><h3 style="margin:8px 0 4px;">Monsoon</h3>
+          <p class="muted mb-0">Sushi, stir-fry, and Southeast Asian street food by the water.</p></div>
+        <div class="muted">Yellow Leaf Bay</div>
+      </div>
+    </div>
+
+    <p class="muted" style="margin-top:28px;font-size:.92rem;">Good to know: alcohol is not served between midnight and 9:00&nbsp;a.m., and many restaurants close on Taniti's national holidays — <a href="good-to-know.html">plan ahead</a>.</p>
+  </div>
+</section>
+
+<div data-slot="footer"></div>
+<script src="assets/site.js"></script>
+</body>
+</html>
